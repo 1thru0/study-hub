@@ -1,0 +1,49 @@
+﻿<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f4">
+  <meta name="description" content="?먯냼 二쇨린?⑦몴瑜??댄렣蹂닿퀬 媛꾧꺽 諛섎났 ?숈뒿?쇰줈 ?먯냼 湲고샇? ?꾩튂瑜??듯? 蹂댁꽭??">
+  <title>Study Hub | ?먯냼 二쇨린?⑦몴</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Study Hub ??><span class="brand-mark" aria-hidden="true">S</span><span>Study Hub</span></a>
+      <div class="top-meta"><span class="live-dot" aria-hidden="true"></span><span>?먯냼 蹂듭뒿 移대뱶</span></div>
+    </header>
+    <section class="intro" id="top">
+      <div><p class="eyebrow">ELEMENTS 01??0</p><h1>二쇨린?⑦몴瑜?br><em>??寃껋쑝濡?/em></h1><p class="intro-copy">?먯냼??醫낅쪟? ?꾩튂瑜??댄렣蹂닿퀬, 吏㏃? 蹂듭뒿?쇰줈 湲곗뼲???ㅼ졇 蹂댁꽭?? 諛곗슫 ?댁슜? 媛꾧꺽???먭퀬 ?ㅼ떆 留뚮궔?덈떎.</p></div>
+      <div class="hero-orbit" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="atom-core">Ne</div><span class="electron e-one"></span><span class="electron e-two"></span><span class="electron e-three"></span><span class="orbit-caption">10 / ?ㅼ삩</span></div>
+    </section>
+    <section class="dashboard" aria-label="蹂듭뒿 ?꾪솴">
+      <div class="stat-card due-card"><div class="stat-icon" aria-hidden="true">??/div><div><span class="stat-label">蹂듭뒿??移대뱶</span><strong id="dueCount">20</strong><span class="stat-note">媛??먯냼</span></div></div>
+      <div class="stat-card"><div class="stat-icon soft" aria-hidden="true">??/div><div><span class="stat-label">?꾩껜 移대뱶</span><strong>20</strong><span class="stat-note">1踰덈???20踰덇퉴吏</span></div></div>
+      <div class="stat-card"><div class="stat-icon soft" aria-hidden="true">??/div><div><span class="stat-label">蹂듭뒿 ?꾨즺</span><strong id="reviewedCount">0</strong><span class="stat-note">?꾩쟻 ?뺣떟</span></div></div>
+      <button class="start-button" id="startButton" type="button"><span>蹂듭뒿 ?쒖옉</span><span class="button-arrow" aria-hidden="true">??/span></button>
+    </section>
+    <section class="workspace" aria-labelledby="tableTitle">
+      <div class="section-heading"><div><p class="eyebrow">?쒕늿??蹂대뒗 ?먯냼</p><h2 id="tableTitle">?먯옄 踰덊샇 1??0</h2></div><div class="legend" aria-label="?먯냼 遺꾨쪟"><span><i class="swatch metal"></i>湲덉냽</span><span><i class="swatch metalloid"></i>以湲덉냽</span><span><i class="swatch nonmetal"></i>鍮꾧툑??/span></div></div>
+      <p class="table-hint">?먯냼 移대뱶瑜??꾨Ⅴ硫??먯옄 踰덊샇, 湲고샇, ?대쫫怨??꾩튂瑜??뺤씤?????덉뼱??</p>
+      <div class="table-wrap"><div class="periodic-grid" id="periodicGrid" aria-label="?먯옄 踰덊샇 1遺??20源뚯???媛꾨떒 二쇨린?⑦몴"></div></div>
+      <div class="grid-footer"><span><span class="tiny-spark" aria-hidden="true">??/span>?먯냼 移대뱶瑜??뚮윭 ?먯꽭???댄렣蹂댁꽭??/span><span>議?<b>1??8</b> &nbsp;쨌&nbsp; 二쇨린 <b>1??</b></span></div>
+    </section>
+    <footer>議곌툑???듯엳怨? ?ㅻ옒 湲곗뼲?섍린. <span>STUDY HUB 쨌 ELEMENTS</span></footer>
+  </main>
+  <div class="modal-backdrop hidden" id="reviewModal" role="dialog" aria-modal="true" aria-labelledby="promptTitle">
+    <div class="review-panel">
+      <div class="review-top"><button class="icon-button" id="closeReview" type="button" aria-label="蹂듭뒿 ?リ린">횞</button><div class="review-progress"><div class="progress-track"><div id="progressFill"></div></div><span id="progressText">1 / 20</span></div><span class="review-tag">媛꾧꺽 蹂듭뒿</span></div>
+      <div class="question-area"><p class="eyebrow" id="questionKind">?꾩튂 李얘린</p><h2 id="promptTitle"></h2><p class="prompt-sub" id="promptSub"></p><div id="answerArea"></div><div class="feedback hidden" id="feedback" aria-live="polite"></div><button class="check-button" id="checkButton" type="button">?뺣떟 ?뺤씤 <span aria-hidden="true">??/span></button></div>
+      <div class="review-foot"><span>?뺣떟???뺤씤?섍퀬 ?ㅼ쓬 移대뱶濡??섏뼱媛??</span><span id="questionCounter">?먯냼 1 / 20</span></div>
+    </div>
+  </div>
+  <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
+
