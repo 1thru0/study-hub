@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f4">
+  <meta name="description" content="Study Hub is a personal library of small, useful learning apps.">
+  <title>Study Hub — your learning library</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar"><a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">S</span>Study Hub</a><span class="top-note"><i></i> Your learning library</span></header>
+    <section class="hero" id="top"><div><p class="eyebrow">A PLACE TO KEEP LEARNING</p><h1>Small tools.<br><em>Steady progress.</em></h1><p class="hero-copy">A home for the study apps you make and use. Find a tool, pick up where you left off, and keep going at your own pace.</p></div><div class="hero-art" aria-hidden="true"><span class="orb orb-a">✦</span><span class="orb orb-b">Aa</span><span class="orb orb-c">∑</span><span class="orbit-line"></span></div></section>
+    <section class="toolbar" aria-label="Browse applications"><label class="search"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search your library" autocomplete="off" aria-label="Search applications"></label><label class="filter-label">Subject<select id="subjectFilter" aria-label="Filter by subject"><option value="all">All subjects</option></select></label><span class="app-count" id="appCount">0 apps</span></section>
+    <section class="section-block" aria-labelledby="recentTitle"><div class="section-title"><div><p class="eyebrow">PICK UP WHERE YOU LEFT OFF</p><h2 id="recentTitle">Recently added</h2></div><span class="section-caption">Newest tools in your library</span></div><div id="recentGrid" class="app-grid"></div></section>
+    <section class="section-block all-block" aria-labelledby="libraryTitle"><div class="section-title"><div><p class="eyebrow">YOUR COLLECTION</p><h2 id="libraryTitle">All applications</h2></div><span class="section-caption" id="resultSummary">Browse by subject or search</span></div><div id="appGrid" class="app-grid"></div><div class="empty-state" id="emptyState"><span class="empty-icon" aria-hidden="true">✳</span><h3>Your library is ready</h3><p>Study apps will show up here when they’re added to the catalogue.</p></div></section>
+    <footer><span>STUDY HUB</span><span>Made for curious minds, one app at a time.</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
