@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "id": "periodic-table-20",
+    "name": "Periodic Table Spaced Review",
+    "subject": "Chemistry",
+    "category": "Memorisation",
+    "description": "Review the first 20 elements by name, symbol, type, period, group, and position.",
+    "path": "apps/chemistry/periodic-table/",
+    "version": "1.0",
+    "status": "active",
+    "dateAdded": "2026-12-31",
+    "icon": "Ne"
+  }
+]
